@@ -1,0 +1,9 @@
+# Puzzle inputs should not be shared publicly
+input
+input.txt
+
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
